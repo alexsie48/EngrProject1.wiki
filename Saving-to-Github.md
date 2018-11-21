@@ -8,3 +8,5 @@ this is to keep the most up to date available.
 7. Enter your GitHub "Username" and "Password" in the Dialog box then click "OK".
 
 Your Changes have been saved to the main project
+
+**REMEMBER!!!!!** Before you start editing make sure to follow step 1 and fetch new data everytime you start working.
